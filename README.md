@@ -44,6 +44,9 @@ folder, so it is not included in this repository.
 - Test following reliability, measured distance, obstacle handling, and safe
   stopping under controlled conditions. Do not enable motor mode until these
   items and person-specific recognition are complete and validated.
+- Add device authentication to photo upload/delete before using the API outside
+  an isolated, trusted hotspot. The current API restricts client IP addresses
+  but does not authenticate individual devices.
 
 ## Set up on Windows
 

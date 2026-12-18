@@ -45,3 +45,6 @@ motors directly from a high-level computer.
 
 Mount HC-SR04 in the front centre. Keep it 15-30 cm above the floor and away from
 moving wheels or vibrating parts.
+
+The firmware stops when the sensor reports an obstacle within the threshold or
+returns no echo. Test this behavior with the wheels raised before any floor test.

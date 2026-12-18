@@ -1,4 +1,4 @@
-c:\Users\UNIS\Pictures\Screenshots\Screenshot 2026-12-13 095325.png/*
+/*
   Serial commands: F,<speed> | B,<speed> | L,<speed> | R,<speed> | S,0
   Supports L298N, L293D, and BTS7960 through compile-time motor driver selection.
 */
@@ -16,10 +16,10 @@ c:\Users\UNIS\Pictures\Screenshots\Screenshot 2026-12-13 095325.png/*
 #define IN4 10
 
 // BTS7960 alternate connections
-#define RPWM 5
-#define LPWM 6
-#define RPWM_RIGHT 9
-#define LPWM_RIGHT 10
+#define LPWM 5
+#define RPWM 6
+#define LPWM_RIGHT 9
+#define RPWM_RIGHT 10
 
 #define TRIG_PIN 11
 #define ECHO_PIN 12
@@ -98,7 +98,7 @@ unsigned int readUltrasonicCm() {
   delayMicroseconds(10);
   digitalWrite(TRIG_PIN, LOW);
   unsigned long duration = pulseIn(ECHO_PIN, HIGH, 25000);
-  if (duration == 0) return 400;
+  if (duration == 0) return 0;
   return duration * 0.034 / 2;
 }
 
