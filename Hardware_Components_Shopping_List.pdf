@@ -1,0 +1,165 @@
+%PDF-1.4
+%ASCII
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 5470 >>
+stream
+0.035 0.075 0.130 rg 0 726 595 116 re f
+0.350 0.860 0.700 rg 0 726 7 116 re f
+0.350 0.860 0.700 rg BT /F2 9 Tf 1 0 0 1 38 805 Tm (HUMAN FOLLOWING TROLLEY  /  HARDWARE GUIDE) Tj ET
+1.000 1.000 1.000 rg BT /F2 22 Tf 1 0 0 1 38 773 Tm (Standalone hardware checklist) Tj ET
+0.780 0.840 0.910 rg BT /F1 9.5 Tf 1 0 0 1 38 751 Tm (Trolley computer + phone app  |  Smooth indoor floor  |  5 kg payload) Tj ET
+0.350 0.860 0.700 rg BT /F2 9 Tf 1 0 0 1 522 805 Tm (1 / 2) Tj ET
+0.940 0.960 0.980 rg 38 669 519 47 re f
+0.350 0.860 0.700 rg 38 669 5 47 re f
+0.100 0.160 0.230 rg BT /F2 10 Tf 1 0 0 1 54 697 Tm (How the finished project runs) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 680 Tm (The Pi runs the camera and trolley software. The phone connects by Wi-Fi and BLE.) Tj ET
+0.060 0.480 0.390 rg BT /F2 10 Tf 1 0 0 1 38 648 Tm (01  TROLLEY COMPUTER + CAMERA  \(REQUIRED\)) Tj ET
+0.840 0.880 0.920 RG 0.7 w 38 641 m 557 641 l S
+0.350 0.860 0.700 rg 40 626 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 625 Tm (Raspberry Pi 4, 4 GB RAM) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 612 Tm (Mount on the trolley. It runs Python vision, the status API, Wi-Fi and BLE; no laptop is) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 601 Tm (connected during operation.) Tj ET
+0.350 0.860 0.700 rg 40 587 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 586 Tm (64 GB A2 microSD card) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 573 Tm (Install Raspberry Pi OS and the trolley software. Use a reputable card.) Tj ET
+0.350 0.860 0.700 rg 40 559 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 558 Tm (USB UVC webcam or compatible Pi camera + mount) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 545 Tm (Mount facing the person. The laptop webcam cannot serve as the trolley camera when the laptop is) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 534 Tm (not there.) Tj ET
+0.350 0.860 0.700 rg 40 520 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 519 Tm (Pi cooling case / heatsinks) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 506 Tm (Helps keep the Pi cool during continuous camera inference.) Tj ET
+0.060 0.480 0.390 rg BT /F2 10 Tf 1 0 0 1 38 490 Tm (02  CONTROLLER + OBSTACLE SENSOR) Tj ET
+0.840 0.880 0.920 RG 0.7 w 38 483 m 557 483 l S
+0.350 0.860 0.700 rg 40 468 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 467 Tm (Arduino Uno R3 \(or compatible\) + USB cable) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 454 Tm (Connect to the Pi by USB; it handles motor commands and the existing controller firmware.) Tj ET
+0.350 0.860 0.700 rg 40 440 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 439 Tm (1 x HC-SR04 ultrasonic sensor) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 426 Tm (The current Arduino sketch supports one forward sensor for a basic obstacle-stop demonstration.) Tj ET
+0.060 0.480 0.390 rg BT /F2 10 Tf 1 0 0 1 38 410 Tm (03  DRIVE + CHASSIS) Tj ET
+0.840 0.880 0.920 RG 0.7 w 38 403 m 557 403 l S
+0.350 0.860 0.700 rg 40 388 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 387 Tm (2WD metal chassis, two wheels, one caster wheel, motor brackets) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 374 Tm (Select a chassis rated for at least 10 kg total and wheels/hubs that match the motor shafts.) Tj ET
+0.350 0.860 0.700 rg 40 360 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 359 Tm (2 x 12 V geared DC motors, about 100-150 RPM) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 346 Tm (Starting target: 10-15 kg-cm rated output torque each. Ask for rated current and stall current.) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 335 Tm (Encoders are optional; current software does not use them.) Tj ET
+0.350 0.860 0.700 rg 40 321 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 320 Tm (Dual-channel motor driver) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 307 Tm (Choose only after checking each motor current; its channel ratings must suit the motors.) Tj ET
+0.060 0.480 0.390 rg BT /F2 10 Tf 1 0 0 1 38 291 Tm (04  TROLLEY POWER + SAFETY) Tj ET
+0.840 0.880 0.920 RG 0.7 w 38 284 m 557 284 l S
+0.350 0.860 0.700 rg 40 269 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 268 Tm (12 V battery with BMS + chemistry-matched charger) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 255 Tm (Choose the discharge-current rating after the motors and driver are selected.) Tj ET
+0.350 0.860 0.700 rg 40 241 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 240 Tm (12 V to regulated 5 V, 5 A buck converter for Pi) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 227 Tm (Power the Pi separately from the motor rail; secure and ventilate the converter.) Tj ET
+0.350 0.860 0.700 rg 40 213 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 212 Tm (Inline battery fuse + latching emergency-stop switch) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 199 Tm (Fuse near the battery. Switch and wiring must be rated for the battery and motor current.) Tj ET
+0.350 0.860 0.700 rg 40 185 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 184 Tm (Motor wire, connectors, heat-shrink and mounting hardware) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 171 Tm (Size wire/connectors for motor current; secure the battery and boards to the chassis.) Tj ET
+0.340 0.400 0.480 rg BT /F2 8 Tf 1 0 0 1 38 30 Tm (The phone and laptop are not motor-power or trolley-computing hardware.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 5289 >>
+stream
+0.035 0.075 0.130 rg 0 726 595 116 re f
+0.350 0.860 0.700 rg 0 726 7 116 re f
+0.350 0.860 0.700 rg BT /F2 9 Tf 1 0 0 1 38 805 Tm (HUMAN FOLLOWING TROLLEY  /  HARDWARE GUIDE) Tj ET
+1.000 1.000 1.000 rg BT /F2 22 Tf 1 0 0 1 38 773 Tm (Phone connection + buying checks) Tj ET
+0.780 0.840 0.910 rg BT /F1 9.5 Tf 1 0 0 1 38 751 Tm (Wireless operation  |  Verify motor, driver and battery compatibility) Tj ET
+0.350 0.860 0.700 rg BT /F2 9 Tf 1 0 0 1 522 805 Tm (2 / 2) Tj ET
+0.100 0.160 0.230 rg BT /F2 12 Tf 1 0 0 1 38 698 Tm (Phone-to-trolley connection) Tj ET
+0.340 0.400 0.480 rg BT /F1 9 Tf 1 0 0 1 38 677 Tm (The Android phone runs the companion app and BLE beacon. The Pi hosts the status service and) Tj ET
+0.340 0.400 0.480 rg BT /F1 9 Tf 1 0 0 1 38 663 Tm (can create the trolley Wi-Fi hotspot after it is configured. Pi 4 includes Wi-Fi and Bluetooth;) Tj ET
+0.340 0.400 0.480 rg BT /F1 9 Tf 1 0 0 1 38 649 Tm (no separate Wi-Fi or Bluetooth dongle is normally needed.) Tj ET
+0.940 0.960 0.980 rg 38 596 519 39 re f
+0.350 0.860 0.700 rg 38 596 5 39 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 618 Tm (Laptop role) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 603 Tm (Optional for setup/programming only; it is not part of the running trolley.) Tj ET
+0.060 0.480 0.390 rg BT /F2 10 Tf 1 0 0 1 38 574 Tm (BEFORE CHECKOUT - GET THESE SPECS FROM THE MOTOR SELLER) Tj ET
+0.840 0.880 0.920 RG 0.7 w 38 567 m 557 567 l S
+0.350 0.860 0.700 rg 40 552 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 551 Tm (Rated and stall current) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 538 Tm (Get both values for the exact 12 V motor. Voltage and RPM alone are not enough.) Tj ET
+0.350 0.860 0.700 rg 40 524 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 523 Tm (Rated gearbox output torque) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 510 Tm (Check rated torque, not only peak/stall torque. Confirm the shaft fits the wheel hub.) Tj ET
+0.350 0.860 0.700 rg 40 496 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 495 Tm (Driver current per channel) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 482 Tm (Check continuous and peak ratings against the motor data. Firmware defaults to L298N; another driver) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 471 Tm (needs a firmware/pin compatibility check.) Tj ET
+0.350 0.860 0.700 rg 40 457 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 456 Tm (Battery and BMS current) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 443 Tm (Must suit both motors and the driver. Use only a charger made for the exact battery chemistry and) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 432 Tm (voltage.) Tj ET
+0.350 0.860 0.700 rg 40 418 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 417 Tm (Total loaded weight) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 404 Tm (Include the chassis, motors, battery, Pi, camera and the 5 kg payload.) Tj ET
+0.700 0.240 0.280 rg BT /F2 10 Tf 1 0 0 1 38 388 Tm (DO NOT ORDER YET) Tj ET
+0.350 0.860 0.700 rg 40 372 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 371 Tm (Wait) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 358 Tm (Motor driver and battery until the exact motors current and torque are confirmed.) Tj ET
+0.350 0.860 0.700 rg 40 344 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 343 Tm (Wait) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 330 Tm (UWB modules until the Android phone model is confirmed to support UWB and a compatible trolley module) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 319 Tm (is chosen.) Tj ET
+0.350 0.860 0.700 rg 40 305 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 304 Tm (Wait) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 291 Tm (GPS hardware for this indoor-only prototype; indoor GPS is unreliable.) Tj ET
+0.350 0.860 0.700 rg 40 277 5 5 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 54 276 Tm (Wait) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 263 Tm (Extra distance claims from Wi-Fi or BLE. The beacon reports phone presence only, not dependable metres) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 54 252 Tm (or direction.) Tj ET
+0.060 0.480 0.390 rg BT /F2 10 Tf 1 0 0 1 38 236 Tm (SAFE FIRST TEST) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 38 219 Tm (1. Keep motor output disabled while checking the Pi camera and phone connection.) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 38 206 Tm (2. Raise the wheels for the first motor test; keep the emergency stop within reach.) Tj ET
+0.340 0.400 0.480 rg BT /F1 8.5 Tf 1 0 0 1 38 193 Tm (3. Start at low speed in a clear area. Camera lost = trolley stops; it does not chase the phone.) Tj ET
+0.940 0.960 0.980 rg 38 36 519 68 re f
+0.350 0.860 0.700 rg 38 101 519 3 re f
+0.100 0.160 0.230 rg BT /F2 9.5 Tf 1 0 0 1 51 83 Tm (Before buying the driver and battery) Tj ET
+0.340 0.400 0.480 rg BT /F1 8 Tf 1 0 0 1 51 67 Tm (Send the exact motor listing or a clear label photo with rated current, stall current and torque so the parts) Tj ET
+0.340 0.400 0.480 rg BT /F1 8 Tf 1 0 0 1 51 57 Tm (can be matched.) Tj ET
+0.340 0.400 0.480 rg BT /F1 7.5 Tf 1 0 0 1 38 22 Tm (Prototype guide only. Confirm seller specifications and wiring before powering the trolley.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000016 00000 n 
+0000000065 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000005794 00000 n 
+0000005930 00000 n 
+0000011270 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+11406
+%%EOF

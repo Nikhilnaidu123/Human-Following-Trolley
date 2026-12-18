@@ -1,0 +1,20 @@
+{
+  "camera_index": 0,
+  "model": "yolo11n.pt",
+  "confidence": 0.5,
+  "inference_size": 416,
+  "max_motor_speed": 100,
+  "status_server_host": "0.0.0.0",
+  "status_server_port": 8765,
+  "enrollment_directory": "data/enrollment",
+  "ble_presence_enabled": false,
+  "ble_service_uuid": "6f7a0001-9c4b-4b9d-a1c6-5628a68b1a01",
+  "serial_port": "COM3",
+  "serial_baud": 115200,
+  "target_follow_area": 0.18,
+  "center_dead_zone": 0.12,
+  "stop_distance_cm": 35,
+  "obstacle_distance_cm": 25,
+  "frame_width": 640,
+  "frame_height": 480
+}
